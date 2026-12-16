@@ -149,3 +149,11 @@ INFO    -  Documentation built in 0.63 seconds
 - [实践 03：Pi Agent 源码获取、依赖安装与本地编译](practice-03.md)
 - [实践 04：Pi Agent 的模型调用与运行流程](practice-04.md)
 - [实践 05：Pi Agent 工具调用与会话恢复](practive-05.md)（作业文档原文件名；同内容副本：[practice-05.md](practice-05.md)）
+
+### 小组实践 06/07 候选功能草案
+
+- 候选功能与实现：[Draft PR #1：session-files 项目扩展](https://github.com/astudytissue/pi-hunnu-2026/pull/1)
+- 需求分析草案：[06-session-files-requirements.md](https://github.com/astudytissue/pi-hunnu-2026/blob/feat/session-files-zhoujiahao/practice/06-session-files-requirements.md)
+- 验证记录：[07-session-files-verification.md](https://github.com/astudytissue/pi-hunnu-2026/blob/feat/session-files-zhoujiahao/practice/07-session-files-verification.md)
+
+当前小组仓库尚未启用 Issues，正式的需求 Issue、任务 Issue、Project 看板、交叉评审和组长验收还不能按课程流程提交；Draft PR 已创建并请求组长 `maplen1ght` 复核。
