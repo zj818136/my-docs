@@ -1,0 +1,38 @@
+flowchart TB
+  subgraph L1["L1 应用入口层"]
+    CA["coding-agent"]
+  end
+  subgraph L2["L2 编排 / 运行时层"]
+    AG["agent"]
+    DU["durable"]
+    EN["env"]
+  end
+  subgraph L3["L3 核心能力层"]
+    AI["ai"]
+    CH["chord"]
+    TU["tui"]
+    CM["codemode"]
+    MC["mcp"]
+  end
+  subgraph L4["L4 基础层"]
+    SC["schema"]
+    TE["telemetry"]
+  end
+  CA --> AG
+  CA --> AI
+  CA --> CM
+  CA --> MC
+  CA --> TU
+  AG --> AI
+  AG --> SC
+  DU --> CH
+  DU --> AI
+  DU --> CM
+  DU --> SC
+  DU --> TE
+  EN --> DU
+  EN --> CH
+  CH --> SC
+  CH --> TE
+  AI --> SC
+  AI --> TE
