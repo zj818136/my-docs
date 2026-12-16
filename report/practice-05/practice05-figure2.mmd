@@ -1,0 +1,21 @@
+flowchart TB
+    S["A 阶段结束：已读 handoff.txt<br/>并回答待办和启动命令"] --> Q["退出 Pi，比较两种继续方式"]
+    Q --> L1["恢复旧会话"]
+    Q --> R1["新建会话"]
+    subgraph LEFT["恢复旧会话：node ... dist/cli.js -c"]
+        L1 --> L2["main.ts: createSessionManager()<br/>parsed.continue 为 true<br/>SessionManager.continueRecent(cwd, sessionDir)"]
+        L2 --> L3["打开会话文件<br/>sdk.ts: sessionManager.buildSessionContext()<br/>恢复历史 messages"]
+        L3 --> L4["上下文包含 system、A 的提问、<br/>read toolCall、toolResult、A 的回复"]
+        L4 --> L5["用户输入同一段 README 起草请求"]
+        L5 --> L6["AgentSession.prompt → Agent.prompt<br/>Agent loop 把恢复历史 + 新提问发给模型"]
+        L6 --> L7["模型看到启动命令<br/>回答包含 npm run demo -- --profile river-8351"]
+    end
+    subgraph RIGHT["新建会话：/new"]
+        R1 --> R2["interactive-mode.ts: text 为 /new<br/>handleClearCommand()<br/>runtimeHost.newSession()"]
+        R2 --> R3["SessionManager.create(cwd, sessionDir)<br/>新会话聊天历史为空"]
+        R3 --> R4["用户输入完全相同的 README 起草请求"]
+        R4 --> R5["Agent loop 只发送 system + 新提问"]
+        R5 --> R6["模型没有交接单信息<br/>回答无法完成并说明缺少命令"]
+    end
+    L7 --> E1["回答包含完整命令<br/>没有重新调用工具"]
+    R6 --> E2["回答不包含命令<br/>没有调用工具"]
