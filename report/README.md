@@ -156,4 +156,4 @@ INFO    -  Documentation built in 0.63 seconds
 - 需求分析草案：[06-session-files-requirements.md](https://github.com/astudytissue/pi-hunnu-2026/blob/feat/session-files-zhoujiahao/practice/06-session-files-requirements.md)
 - 验证记录：[07-session-files-verification.md](https://github.com/astudytissue/pi-hunnu-2026/blob/feat/session-files-zhoujiahao/practice/07-session-files-verification.md)
 
-当前小组仓库尚未启用 Issues，正式的需求 Issue、任务 Issue、Project 看板、交叉评审和组长验收还不能按课程流程提交；Draft PR 已创建并请求组长 `maplen1ght` 复核。
+当前小组仓库尚未启用 Issues，正式的需求 Issue、任务 Issue、Project 看板、交叉评审和组长验收还不能按课程流程提交；Draft PR 已创建，并已向组长 `maplen1ght` 和组员 `Zhu20060529`、`Liuziyu0714` 请求复核。
