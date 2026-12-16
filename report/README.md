@@ -1,4 +1,4 @@
-﻿# 实践项目2：个人实验报告
+# 实践项目2：个人实验报告
 
 ## 1. 基本信息
 
@@ -141,3 +141,11 @@ INFO    -  Documentation built in 0.63 seconds
 
 **5. 本次方案为何无需创建 `gh-pages` 分支？**
 官方方案把"发布载体"从分支换成了 artifact：`upload-pages-artifact` 把 `site/` 打包成 Actions 产物，`deploy-pages` 通过 Pages 的部署 API 直接把它发布出去，全程不写入任何分支。分支发布（把构建结果推到 `gh-pages`）需要额外写权限，还容易和内置的 `pages build and deployment` 相互覆盖，官方方案没有这两个问题。
+
+## 5. Pi Agent 实践课报告
+
+- [实践 01：Pi Agent 安装与基础使用](practice-01.md)
+- [实践 02：小组组织建仓与源码阅读](practice-02.md)
+- [实践 03：Pi Agent 源码获取、依赖安装与本地编译](practice-03.md)
+- [实践 04：Pi Agent 的模型调用与运行流程](practice-04.md)
+- [实践 05：Pi Agent 工具调用与会话恢复](practive-05.md)（作业文档原文件名；同内容副本：[practice-05.md](practice-05.md)）
