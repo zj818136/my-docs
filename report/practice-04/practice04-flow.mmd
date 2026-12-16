@@ -1,0 +1,11 @@
+flowchart LR
+  U["用户"] --> CA["coding-agent<br/>CLI / TUI / 工具 / 会话"]
+  CA --> AG["agent<br/>Agent loop"]
+  AG -->|"上下文：system / user / tool results"| AI["ai<br/>LLM API 与 provider 适配"]
+  AI -->|"HTTPS 请求"| M[("远程模型服务")]
+  M -->|"文本或 toolCall"| AI
+  AI --> AG
+  AG -->|"执行 read 工具"| R["read 工具<br/>读取 practice4.txt"]
+  R -->|"toolResult"| AG
+  AG --> CA
+  CA --> U
