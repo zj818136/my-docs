@@ -156,9 +156,10 @@ INFO    -  Documentation built in 0.63 seconds
 - 实践 06 需求 Issue：[#2](https://github.com/astudytissue/pi-hunnu-2026/issues/2)，需求定稿见 [06-session-files-requirements.md](https://github.com/astudytissue/pi-hunnu-2026/blob/main/practice/06-session-files-requirements.md)
 - 我负责的实践 07 任务：[#3 实现 /session-files 扩展功能](https://github.com/astudytissue/pi-hunnu-2026/issues/3)
 - 功能 PR：[PR #1](https://github.com/astudytissue/pi-hunnu-2026/pull/1)，已同步 `main`、转为 Ready for review，正文关联 `Closes #3` / `Refs #2`；当前分支提交 `064dc7a`
+- 实践 07 课程仓库 Issue：[#741](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/741)（已提交；独立验证和评审记录完成后补充到原 Issue）
 - 验证记录：[07-session-files-verification.md](https://github.com/astudytissue/pi-hunnu-2026/blob/feat/session-files-zhoujiahao/practice/07-session-files-verification.md)
 - 项目看板：https://github.com/orgs/astudytissue/projects/1
 
 2026-12-18 凌晨已在 QQ 群「GitHub小组」通知：周家浩这边已完成，刘子瑜、朱家豪可以按《三人操作说明》开始测试与评审。由于当前 GitHub token 没有 Project 权限，任务 #3 的看板卡片无法由我移动，已在群内请组长协助移到 In review。
 
-待完成：刘子瑜、朱家豪在任务 #4/#5 提交独立验证记录并在 PR #1 留下评审意见；组长合并 PR；之后提交本人实践 07 课程仓库 Issue，并由组长完成实践 08 验收提交。
+待完成：刘子瑜、朱家豪在任务 #4/#5 提交独立验证记录并在 PR #1 留下评审意见；组长合并 PR；本人实践 07 Issue #741 补充评审记录；组长完成实践 08 验收提交。
