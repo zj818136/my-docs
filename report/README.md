@@ -152,6 +152,7 @@ INFO    -  Documentation built in 0.63 seconds
 
 ### 小组实践 06–08 进展
 
+- 小组项目详细记录：[practice-06-08.md](practice-06-08.md)
 - 小组仓库：https://github.com/astudytissue/pi-hunnu-2026
 - 实践 06 需求 Issue：[#2](https://github.com/astudytissue/pi-hunnu-2026/issues/2)，需求定稿见 [06-session-files-requirements.md](https://github.com/astudytissue/pi-hunnu-2026/blob/main/practice/06-session-files-requirements.md)
 - 我负责的实践 07 任务：[#3 实现 /session-files 扩展功能](https://github.com/astudytissue/pi-hunnu-2026/issues/3)
