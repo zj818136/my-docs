@@ -8,7 +8,7 @@
 - 我的实践 07 任务：#3 <https://github.com/astudytissue/pi-hunnu-2026/issues/3>
 - 我的实践 07 课程仓库 Issue：#741 <https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/741>
 
-> 当前状态：周家浩负责的实践 07 实现与 PR 已完成；PR 经独立验证和评审后由组长合入 `main`，固定交付 tag 为 `v1-session-files`。实践 08 小组验收材料已提交到课程仓库 Issue #763，需求 Issue #2 已关闭。
+> 当前状态：周家浩负责的实践 07 实现与 PR 已完成；PR 经独立验证和评审后由组长合入 `main`，固定交付 tag 为 `v1-session-files`。实践 08 小组验收材料已准备，课程仓库验收 Issue 由组长提交；需求 Issue #2 已关闭。
 
 ## 一、实践 06：需求分析
 
@@ -78,7 +78,7 @@ PR #1 已同步 `main` 并完成评审，组长 maplen1ght 于 2026-12-18 将其
 - 固定交付版本：tag `v1-session-files`，指向 `e0056d8d62fba8d4255a4568ed50234e0659c611`；功能合入提交 `babee3bd6e1fb683a14cdc15e57f485a2975af34`
 - 交付说明与运行步骤：小组仓库 [README.md](https://github.com/astudytissue/pi-hunnu-2026/blob/v1-session-files/README.md) 的“小组交付”一节
 - 独立验证：刘子瑜在任务 #4 完成正常/空会话/失败调用验证，朱家豪在任务 #5 完成回归验证；记录分别见 [任务 #4](https://github.com/astudytissue/pi-hunnu-2026/issues/4#issuecomment-7844741395)、[任务 #5](https://github.com/astudytissue/pi-hunnu-2026/issues/5#issuecomment-7845350212)
-- 课程仓库小组验收 Issue：[#763](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/763)
+- 课程仓库小组验收 Issue：由组长 maplen1ght 提交
 - 需求 Issue #2 已补充验收结论并关闭，Project 状态为 Done。
 
 ## 四、知识点
@@ -101,4 +101,4 @@ PR #1 已同步 `main` 并完成评审，组长 maplen1ght 于 2026-12-18 将其
 - 功能 PR：[#1](https://github.com/astudytissue/pi-hunnu-2026/pull/1)，已合入 `main`；
 - 朱家豪评审：[PR #1 review](https://github.com/astudytissue/pi-hunnu-2026/pull/1#pullrequestreview-6413379522)；
 - 组长确认：[PR #1 review](https://github.com/astudytissue/pi-hunnu-2026/pull/1#pullrequestreview-6413698700)；
-- 小组课程验收材料：[Issue #763](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/763)。
+- 实践 08 小组课程验收材料：由组长 maplen1ght 提交。

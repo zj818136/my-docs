@@ -160,7 +160,7 @@ INFO    -  Documentation built in 0.63 seconds
 - 固定交付版本：tag `v1-session-files`（`e0056d8d62fba8d4255a4568ed50234e0659c611`）
 - 实践 07 课程仓库 Issue：[#741](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/741)，已补充评审、合并和独立验证链接
 - 验证记录：[07-session-files-verification.md](https://github.com/astudytissue/pi-hunnu-2026/blob/main/practice/07-session-files-verification.md)
-- 实践 08 课程仓库小组验收 Issue：[#763](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/763)
+- 实践 08 课程仓库小组验收 Issue：由组长提交
 - 项目看板：https://github.com/orgs/astudytissue/projects/1
 
-PR #1 经刘子瑜（任务 #4 正常/空会话/失败调用用例）、朱家豪（任务 #5 回归与运行说明）独立验证，朱家豪和组长 maplen1ght 完成评审并合入。需求 Issue #2 已验收关闭并处于 Project Done 状态；实践 08 的小组验收材料已提交到课程仓库。
+PR #1 经刘子瑜（任务 #4 正常/空会话/失败调用用例）、朱家豪（任务 #5 回归与运行说明）独立验证，朱家豪和组长 maplen1ght 完成评审并合入。需求 Issue #2 已验收关闭并处于 Project Done 状态；实践 08 的课程仓库小组验收 Issue 由组长提交。
