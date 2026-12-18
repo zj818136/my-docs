@@ -8,7 +8,7 @@
 - 我的实践 07 任务：#3 <https://github.com/astudytissue/pi-hunnu-2026/issues/3>
 - 我的实践 07 课程仓库 Issue：#741 <https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/741>
 
-> 当前状态：周家浩的实现任务和 PR 已完成并转为 Ready for review；任务 #4/#5 的独立验证与评审仍待刘子瑜、朱家豪完成，PR 尚未合入 main，实践 08 验收尚未提交。本记录会随评审进展更新。
+> 当前状态：周家浩负责的实践 07 实现与 PR 已完成；PR 经独立验证和评审后由组长合入 `main`，固定交付 tag 为 `v1-session-files`。实践 08 小组验收材料已提交到课程仓库 Issue #763，需求 Issue #2 已关闭。
 
 ## 一、实践 06：需求分析
 
@@ -62,17 +62,24 @@ Files touched in this session branch (1):
 demo.txt — read×1, edit×1
 ```
 
-空会话和失败调用都会输出空会话提示。`/session` 仍能显示原统计，执行 `/session-files` 不增加会话消息数或费用。完整验证记录和截图见 [practice/07-session-files-verification.md](https://github.com/astudytissue/pi-hunnu-2026/blob/feat/session-files-zhoujiahao/practice/07-session-files-verification.md)。
+空会话和失败调用都会输出空会话提示。`/session` 仍能显示原统计，执行 `/session-files` 不增加会话消息数或费用。完整验证记录和截图见 [practice/07-session-files-verification.md](https://github.com/astudytissue/pi-hunnu-2026/blob/main/practice/07-session-files-verification.md)。
 
-![正常用例](https://raw.githubusercontent.com/astudytissue/pi-hunnu-2026/feat/session-files-zhoujiahao/practice/07-session-files/session-files-normal.png)
+![正常用例](https://raw.githubusercontent.com/astudytissue/pi-hunnu-2026/main/practice/07-session-files/session-files-normal.png)
 
 ### 2.4 PR 状态
 
-PR #1 已同步 `main`，当前分支提交为 `064dc7a`，正文注明 `Closes #3` / `Refs #2`，状态为 Ready for review，GitHub 显示可合并。PR 描述中的版本信息、复现步骤和测试结果已按组长提供的模板更新。
+PR #1 已同步 `main` 并完成评审，组长 maplen1ght 于 2026-12-18 将其合入，功能合并提交为 `babee3bd6e1fb683a14cdc15e57f485a2975af34`。PR 描述中的版本信息、复现步骤和测试结果已按组长提供的模板更新。刘子瑜在任务 #4 完成正常、空会话、失败调用用例的独立验证；朱家豪在任务 #5 完成 `/session`、`/export`、工作区无改动回归和 PR 评审；组长确认后合并。
 
 ## 三、实践 08：验收
 
-实践 08 要求组长选定固定的小组交付版本，由非主要实现者在课程版 Pi 上独立复验，并把验收记录提交到课程仓库。当前 PR 尚未完成评审和合并，因此固定版本、独立验收记录及组长的实践 08 课程 Issue 尚未产生；这部分需要组长在评审结束后完成，不能由主要实现者代替。
+实践 08 要求选定固定的小组交付版本，由非主要实现者在课程版 Pi 上独立复验，并把验收记录提交到课程仓库。
+
+- 课程版基线：`c3cc91632d0a1950fb122605b190233f2aa0006e`
+- 固定交付版本：tag `v1-session-files`，指向 `e0056d8d62fba8d4255a4568ed50234e0659c611`；功能合入提交 `babee3bd6e1fb683a14cdc15e57f485a2975af34`
+- 交付说明与运行步骤：小组仓库 [README.md](https://github.com/astudytissue/pi-hunnu-2026/blob/v1-session-files/README.md) 的“小组交付”一节
+- 独立验证：刘子瑜在任务 #4 完成正常/空会话/失败调用验证，朱家豪在任务 #5 完成回归验证；记录分别见 [任务 #4](https://github.com/astudytissue/pi-hunnu-2026/issues/4#issuecomment-7844741395)、[任务 #5](https://github.com/astudytissue/pi-hunnu-2026/issues/5#issuecomment-7845350212)
+- 课程仓库小组验收 Issue：[#763](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/763)
+- 需求 Issue #2 已补充验收结论并关闭，Project 状态为 Done。
 
 ## 四、知识点
 
@@ -88,11 +95,10 @@ PR #1 已同步 `main`，当前分支提交为 `064dc7a`，正文注明 `Closes 
 
 需求 Issue 固定用户问题和验收条件；任务 Issue 把实现、独立验证、回归与文档拆开；功能 PR 由作者提交，非作者在课程版 Pi 上复验并留下评审；最后由组长合并并完成实践 08 验收。这样的分工使每条贡献都有可追溯的 Issue、PR、评审和固定交付版本。
 
-## 五、待补记录
+## 五、验收与贡献证据
 
-- 刘子瑜在任务 #4 提交正常、空会话、失败调用用例的输入、输出和评审意见；
-- 朱家豪在任务 #5 提交 `/session`、`/export`、工作区无改动回归和运行说明；
-- 组长合并 PR #1 并补充实践 08 的固定版本与验收记录；
-- 周家浩在课程仓库 Issue #741 中补充最终评审记录。
-
-截至本记录写入时，PR #1 的评审列表仍为空，任务 #4/#5 只有实现者的提醒评论，PR 尚未合并。
+- 个人实践 07 课程仓库 Issue：[#741](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/741)，已补充评审和合并记录；
+- 功能 PR：[#1](https://github.com/astudytissue/pi-hunnu-2026/pull/1)，已合入 `main`；
+- 朱家豪评审：[PR #1 review](https://github.com/astudytissue/pi-hunnu-2026/pull/1#pullrequestreview-6413379522)；
+- 组长确认：[PR #1 review](https://github.com/astudytissue/pi-hunnu-2026/pull/1#pullrequestreview-6413698700)；
+- 小组课程验收材料：[Issue #763](https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/763)。
